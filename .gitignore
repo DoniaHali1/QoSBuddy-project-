@@ -1,0 +1,29 @@
+/data/*
+!/data/output/.gitkeep
+/models/*
+!/models/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/LLM/mistral-7b-v0.2/
+/LLM/qosbuddy-lora/
+rca_feed.jsonl
+
+# MLflow
+mlruns/
+mlflow_tracking.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# Dashboard backups
+dashboard/index bk.html
+
+# OS
+Thumbs.db
+.DS_Store
